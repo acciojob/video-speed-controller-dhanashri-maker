@@ -1,2 +1,39 @@
 
-/* Your CSS Code here. */
+/* Your CSS Code here. */body {
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+.player {
+  max-width: 750px;
+  border: 2px solid #444;
+}
+
+.viewer {
+  width: 100%;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+.progress {
+  flex: 1;
+  height: 8px;
+  background: #555;
+  cursor: pointer;
+  position: relative;
+}
+
+.progress__filled {
+  width: 0%;
+  height: 100%;
+  background: #f00;
+}
